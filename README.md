@@ -1,6 +1,6 @@
 # 🔍 Bug 侦探 · bug-analyst — 公开展示站
 
-[Bug 侦探](#) 是一个 Bug 自动归因分析 Agent：当飞书项目出现指派给前端/后端/算法成员的新增 Bug 时，自动读取详情、定位代码并深挖归因，输出「原因 + 解决方案 + 代码片段」到评论并 @ 经办人，每天 18:00 给 PM 汇总日报。
+[Bug 侦探](https://tangruikun.github.io/bug-analyst/) 是一个 Bug 自动归因分析 Agent：当飞书项目出现指派给前端/后端/算法成员的新增 Bug 时，自动读取详情、定位代码并深挖归因，输出「原因 + 解决方案 + 代码片段」到评论并 @ 经办人，每天 18:00 给 PM 汇总日报。
 
 本仓库是它的**纯静态公开展示页**——在线演示、工作流、风险分级、能力边界与完整规范文档，全部在一个页面里。
 
@@ -8,7 +8,7 @@
 
 ## 在线访问
 
-GitHub Pages 地址：`https://tangruikun.github.io/bug-analyst/`（启用 Pages 后生效）
+**🔗 在线访问：<https://tangruikun.github.io/bug-analyst/>**
 
 ## 目录结构
 
